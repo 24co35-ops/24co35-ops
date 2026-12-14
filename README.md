@@ -3,12 +3,12 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-      <img src="assets/banner-dark.svg" alt="Ashwith Shetty - Third-year Computer Engineering, AIEM Goa, Team Crimson Syndicate" width="100%">
+      <img src="assets/banner-dark.svg" alt="ASHWITH.CV Access Log boot sequence settling on Ashwith Shetty, Third-year Computer Engineering, AIEM Goa, Team Crimson Syndicate" width="100%">
     </picture>
   </a>
 </p>
 
-Third-year Computer Engineering student (Batch 2024-28) at Agnel Institute of Engineering and Management (AIEM), Goa. I build full-stack systems, AI pipelines, and security tools across FastAPI, Next.js, PostgreSQL, PyTorch, and Java. National hackathon winner (WebNova 2026) with Team Crimson Syndicate.
+Third-year Computer Engineering student (Batch 2024-28) at Agnel Institute of Engineering and Management (AIEM), Goa. I build full-stack products, AI pipelines, and security tools across FastAPI, Next.js, PostgreSQL, PyTorch, and Java. National hackathon winner (WebNova 2026) with Team Crimson Syndicate.
 
 [Portfolio (ashwith.cv)](https://ashwith.cv) · [LinkedIn](https://www.linkedin.com/in/catch-me-if-you-can/) · [GitHub](https://github.com/24co35-ops)
 
@@ -22,13 +22,31 @@ Third-year Computer Engineering student (Batch 2024-28) at Agnel Institute of En
 
 ### 01 // DOSSIER
 
-I work across backend APIs, relational data, deep learning, and interactive frontends where data, security, and practical problems intersect, from medication adherence to climate trends to cybercrime intelligence. Open to internships and research opportunities.
+I build across backend APIs, relational data, deep learning, and interactive frontends where data, security, and practical problems meet, from medication adherence to cybercrime intelligence. Open to internships and research opportunities.
 
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/identity-light.svg">
-    <img src="assets/identity-dark.svg" alt="Identity card for Ashwith Shetty: Computer Engineering Batch 2024-28 at AIEM Goa, 39 honors and awards, 45 certifications across 14 issuers, WebNova 2026 national winner, finalist at AAYAM, SkillUp, and SETU" width="100%">
+    <img src="assets/identity-dark.svg" alt="Identity card for Ashwith Shetty: Computer Engineering Batch 2024-28 at AIEM Goa, Team Crimson Syndicate, open to internships and research opportunities" width="100%">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+    <img src="assets/divider-dark.svg" alt="Cracked glass section divider" width="100%">
+  </picture>
+</p>
+
+### 03 // RECOGNITION ARCHIVE
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/recognition-light.svg">
+    <img src="assets/recognition-dark.svg" alt="Recognition Archive: WebNova 2026 National Winner, SkillUp Hackathon 2026 Regional Finalist, AAYAM Tech Fest Finalist, SETU 2026 Certificate of Achievement, NASA Space Apps Challenge 2026" width="100%">
   </picture>
 </p>
 
@@ -44,11 +62,12 @@ I work across backend APIs, relational data, deep learning, and interactive fron
 
 ### 02 // SYSTEM FILES
 
-| System | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **ADHERA** | Medication adherence platform | `FastAPI` `Supabase` `Alpine.js` | [Source](https://github.com/24co35-ops/ADHERA) · [Live](https://adhera-seven.vercel.app/) |
-| **Eye of Abyss** | Self-hosted cybercrime intelligence and forensics workstation | `FastAPI` `PyTorch` `Next.js` `PostgreSQL` `Neo4j` `Docker` | [Source](https://github.com/24co35-ops/Eye_of_Abyss) |
-| **Tellura** | Spatiotemporal climate trend discovery system | `FastAPI` `React` | [Source](https://github.com/ShivamGawade-XS/NSC) · [Live](https://tellura.onrender.com/) |
+<p>
+  <a href="https://github.com/24co35-ops/ADHERA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-adhera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-adhera-light.svg"><img src="assets/project-adhera-dark.svg" alt="ADHERA - Medication adherence platform built with FastAPI, Supabase, Alpine.js" width="415"></picture></a>
+  <a href="https://github.com/24co35-ops/Eye_of_Abyss"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-eye-of-abyss-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-eye-of-abyss-light.svg"><img src="assets/project-eye-of-abyss-dark.svg" alt="Eye of Abyss - Self-hosted cybercrime intelligence and forensics workstation built with FastAPI, PyTorch, Next.js, PostgreSQL, Neo4j, Docker" width="415"></picture></a>
+</p>
+
+ADHERA live deployment: [adhera-seven.vercel.app](https://adhera-seven.vercel.app/)
 
 <p>
   <picture>
@@ -95,9 +114,9 @@ I work across backend APIs, relational data, deep learning, and interactive fron
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-    <img src="assets/divider-dark.svg" alt="Cracked glass section divider" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/contrib-light.svg">
+    <img src="assets/contrib-dark.svg" alt="GitHub contribution activity graph for 24co35-ops" width="100%">
   </picture>
 </p>
 
@@ -106,3 +125,5 @@ I work across backend APIs, relational data, deep learning, and interactive fron
 Reach out for collaborative research, engineering opportunities, or consultation.
 
 [ashwith.cv](https://ashwith.cv) · [GitHub (@24co35-ops)](https://github.com/24co35-ops) · [LinkedIn (/in/catch-me-if-you-can)](https://www.linkedin.com/in/catch-me-if-you-can/) · [ashwithshetty02012006@gmail.com](mailto:ashwithshetty02012006@gmail.com)
+
+<sub>last synced: 2026-12-14</sub>
