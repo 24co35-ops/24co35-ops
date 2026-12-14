@@ -1,9 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 34" width="136" height="34" role="img" aria-label="FastAPI (APIs)">
+  <defs>
+    <clipPath id="sk-clip-fastapi-light">
+      <polygon points="0,0 127,0 136,9 136,34 9,34 0,25" />
+    </clipPath>
+  </defs>
   <style>
     .sk { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; }
     .dm { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    .shim {
+      transform: translateX(-60px);
+      animation: shardSweep 4.8s ease-in-out 1.05s infinite;
+    }
+    @keyframes shardSweep {
+      0%, 72% { transform: translateX(-60px); opacity: 0; }
+      82% { opacity: 1; }
+      100% { transform: translateX(196px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .shim { display: none !important; animation: none !important; }
+    }
   </style>
   <polygon points="0,0 127,0 136,9 136,34 9,34 0,25" fill="#FFFFFF" stroke="rgba(14, 14, 16, 0.20)" stroke-width="1.1" />
+  <g clip-path="url(#sk-clip-fastapi-light)">
+    <polygon class="shim" points="0,0 24,0 8,34 -16,34" fill="rgba(109, 38, 215, 0.12)" />
+  </g>
   <circle cx="15" cy="17" r="3" fill="#D7263D" />
   <text x="26" y="21.5" class="sk" fill="#0E0E10">FastAPI</text>
   <line x1="84" y1="7" x2="84" y2="27" stroke="rgba(14, 14, 16, 0.12)" stroke-width="1" />
