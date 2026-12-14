@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 34" width="146" height="34" role="img" aria-label="PyTorch (AI/ML)">
+  <style>
+    .sk { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 700; }
+    .dm { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+  </style>
+  <polygon points="0,0 137,0 146,9 146,34 9,34 0,25" fill="#18171B" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1.1" />
+  <circle cx="15" cy="17" r="3" fill="#D7263D" />
+  <text x="26" y="21.5" class="sk" fill="#E5E1E4">PyTorch</text>
+  <line x1="88" y1="7" x2="88" y2="27" stroke="rgba(255, 255, 255, 0.09)" stroke-width="1" />
+  <text x="98" y="20.5" class="dm" fill="#D3BBFF">AI/ML</text>
+</svg>

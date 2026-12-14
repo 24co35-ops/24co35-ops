@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Ashwith Shetty - Third-year Computer Engineering, AIEM Goa, Team Crimson Syndicate">
+  <defs>
+    <linearGradient id="bg-grad-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E0E10" />
+      <stop offset="60%" stop-color="#141316" />
+      <stop offset="100%" stop-color="#0E0E10" />
+    </linearGradient>
+    <linearGradient id="title-grad-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E5E1E4" />
+      <stop offset="100%" stop-color="#70737C" />
+    </linearGradient>
+    <linearGradient id="laser-grad-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7263D" stop-opacity="0" />
+      <stop offset="22%" stop-color="#D7263D" stop-opacity="0.85" />
+      <stop offset="52%" stop-color="#FF2E4D" stop-opacity="1" />
+      <stop offset="85%" stop-color="#D7263D" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#D7263D" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="impact-glow-dark" cx="83%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#D7263D" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#6D26D7" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#0E0E10" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="4" y="4" width="1272" height="312" rx="10" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; letter-spacing: 0.16em; text-transform: uppercase; }
+    .title { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+    .sub { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 500; }
+    .crack {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: crackIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .laser {
+      stroke-dasharray: 100;
+      stroke-dashoffset: 100;
+      animation: crackIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards;
+    }
+    .fade-in {
+      opacity: 0;
+      animation: fadeUp 0.65s ease-out 0.15s forwards;
+    }
+    .sub-reveal {
+      clip-path: inset(0 100% 0 0);
+      animation: typeReveal 1.1s steps(48, end) 0.45s forwards;
+    }
+    .pulse-dot {
+      animation: dotPulse 2.6s ease-in-out infinite;
+    }
+    @keyframes crackIn {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes typeReveal {
+      to { clip-path: inset(0 0 0 0); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .crack, .laser { stroke-dashoffset: 0 !important; animation: none !important; }
+      .fade-in { opacity: 1 !important; transform: none !important; animation: none !important; }
+      .sub-reveal { clip-path: inset(0 0 0 0) !important; animation: none !important; }
+      .pulse-dot { opacity: 1 !important; animation: none !important; }
+    }
+  </style>
+
+  <!-- Base plate -->
+  <rect x="4" y="4" width="1272" height="312" rx="10" fill="url(#bg-grad-dark)" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1.2" />
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="4" y="4" width="1272" height="312" fill="url(#impact-glow-dark)" />
+
+    <!-- Subtle shard facets -->
+    <polygon points="4,4 220,4 115,92 4,60" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.09)" stroke-width="0.8" />
+    <polygon points="1060,148 1276,68 1276,226" fill="rgba(215, 38, 61, 0.08)" stroke="rgba(255, 255, 255, 0.09)" stroke-width="0.8" />
+    <polygon points="940,316 1060,148 1190,316" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255, 255, 255, 0.09)" stroke-width="0.8" />
+
+    <!-- Radiating fractured glass cracks -->
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1099.1 151.6 L 1138.4 143.5 L 1177.5 156.7 L 1217.1 144.9" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="1.35" style="animation-delay:0.12s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1086.3 193.3 L 1103.1 243.5 L 1099.3 300.1 L 1150.0 337.2" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.17s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1068.8 197.6 L 1095.6 242.2 L 1111.0 290.2 L 1154.5 326.0" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.23s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1044.5 178.2 L 1028.0 207.9 L 1025.9 243.9 L 1021.5 278.1" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="1.35" style="animation-delay:0.29s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1003.8 168.9 L 942.9 173.4 L 894.8 218.7 L 834.5 229.0" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.34s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1001.1 135.2 L 939.8 138.9 L 880.7 124.8 L 819.1 137.5" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.40s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1037.8 125.1 L 1006.2 113.8 L 989.6 83.2 L 985.6 44.4" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="1.35" style="animation-delay:0.45s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1050.2 91.2 L 1057.0 32.8 L 1073.8 -24.3 L 1122.6 -73.9" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.51s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1085.4 93.2 L 1098.1 33.3 L 1125.5 -21.0 L 1144.4 -78.5" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.95" style="animation-delay:0.56s" />
+    <path class="crack" pathLength="100" d="M 1060.0 148.0 L 1095.0 122.7 L 1136.6 108.1 L 1182.0 104.6 L 1230.4 119.7" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="1.35" style="animation-delay:0.61s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 105.7 73.1 L 121.2 94.4 L 138.9 113.4 L 162.6 126.5" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="0.9" style="animation-delay:0.18s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 83.4 97.7 L 95.8 139.0 L 106.0 179.8 L 142.4 213.4" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.9" style="animation-delay:0.24s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 54.1 67.7 L 22.0 79.3 L -2.9 106.2 L -32.2 123.5" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="0.9" style="animation-delay:0.30s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 57.6 39.5 L 23.3 36.1 L -4.7 17.4 L -41.8 25.1" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.9" style="animation-delay:0.36s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 83.9 29.8 L 75.8 4.4 L 64.3 -19.8 L 40.8 -38.9" fill="none" stroke="rgba(215, 38, 61, 0.58)" stroke-width="0.9" style="animation-delay:0.42s" />
+    <path class="crack" pathLength="100" d="M 86.0 56.0 L 116.2 40.8 L 144.9 22.8 L 171.7 1.9 L 204.9 -8.3" fill="none" stroke="rgba(229, 225, 228, 0.30)" stroke-width="0.9" style="animation-delay:0.48s" />
+
+    <!-- Top specular line -->
+    <line x1="64" y1="5" x2="1216" y2="5" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1" />
+
+    <!-- Telemetry header -->
+    <circle class="pulse-dot" cx="72" cy="46" r="4" fill="#D7263D" />
+    <text x="86" y="50" class="mono" font-size="11.5" font-weight="600" fill="#C4C6CF">ASHWITH.CV // ACCESS LOG</text>
+
+    <text x="1216" y="50" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#D3BBFF">AIEM, GOA / BATCH 2024-28</text>
+
+    <!-- Main display title -->
+    <g class="fade-in">
+      <text x="64" y="102" class="mono" font-size="12" font-weight="600" fill="#968DA1">24CO35-OPS  <tspan fill="#D7263D">/</tspan>  TEAM CRIMSON SYNDICATE</text>
+      <text x="62" y="180" class="title" font-size="76" fill="url(#title-grad-dark)">ASHWITH SHETTY</text>
+    </g>
+
+    <!-- Crimson laser line intersecting headline -->
+    <path class="laser" pathLength="100" d="M 38 156 L 1242 126" fill="none" stroke="url(#laser-grad-dark)" stroke-width="1.6" />
+    <circle cx="430" cy="146.5" r="3.5" fill="#FFB3B2" />
+    <circle cx="1060" cy="148" r="3.5" fill="#FF2E4D" />
+    <circle cx="1060" cy="148" r="9" fill="none" stroke="#D7263D" stroke-width="0.8" opacity="0.55" />
+
+    <!-- Typewriter / decrypt reveal subtitle -->
+    <g class="sub-reveal">
+      <text x="64" y="236" class="sub" font-size="19.5" fill="#C4C6CF">Third-year Computer Engineering · AIEM Goa · Team Crimson Syndicate</text>
+    </g>
+
+    <!-- Bottom metadata bar -->
+    <line x1="64" y1="266" x2="1216" y2="266" stroke="rgba(255, 255, 255, 0.09)" stroke-width="1" />
+    <rect x="64" y="280" width="154" height="22" rx="3" fill="rgba(109, 38, 215, 0.22)" />
+    <text x="74" y="295" class="mono" font-size="10.5" font-weight="600" fill="#D3BBFF">IDENTITY // VERIFIED</text>
+    <text x="236" y="295" class="mono" font-size="10.5" fill="#968DA1">FULL STACK · SYSTEMS · AI/ML</text>
+    <text x="1216" y="295" text-anchor="end" class="mono" font-size="10.5" fill="#FFB3B2">STATUS: ACTIVE</text>
+
+    <!-- Corner crosshairs -->
+    <path d="M 18 14 L 18 24 M 13 19 L 23 19" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1" />
+    <path d="M 1262 14 L 1262 24 M 1257 19 L 1267 19" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1" />
+    <path d="M 18 296 L 18 306 M 13 301 L 23 301" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1" />
+    <path d="M 1262 296 L 1262 306 M 1257 301 L 1267 301" stroke="rgba(255, 255, 255, 0.16)" stroke-width="1" />
+  </g>
+</svg>
