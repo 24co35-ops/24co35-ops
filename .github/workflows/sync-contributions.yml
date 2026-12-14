@@ -1,0 +1,51 @@
+name: Sync Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  sync-contributions:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Generate themed contribution graphs
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/contrib-dark.svg?color_snake=#d3bbff&color_dots=#16161a,#58101c,#8e192d,#c02238,#ff2e4d
+            assets/contrib-light.svg?color_snake=#5c1ac4&color_dots=#e8e8ee,#f2b8c0,#e37383,#d7263d,#b01e32
+
+      - name: Update last synced date in README
+        run: |
+          TODAY=$(date -u +"%Y-%m-%d")
+          python3 -c '
+          import pathlib, re, sys
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          updated = re.sub(r"last synced: [0-9]{4}-[0-9]{2}-[0-9]{2}", f"last synced: {sys.argv[1]}", text)
+          p.write_text(updated, encoding="utf-8")
+          ' "$TODAY"
+
+      - name: Commit and push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contrib-dark.svg assets/contrib-light.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync contribution graph [skip ci]"
+            git push
+          fi
